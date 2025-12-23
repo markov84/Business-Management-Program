@@ -1,0 +1,43 @@
+<!-- This is a placeholder file to indicate that PWA icons need to be created -->
+<!-- PWA Icons needed for the manifest.json:
+
+Required icons and sizes:
+- favicon-16x16.png (16x16)
+- favicon-32x32.png (32x32) 
+- favicon-96x96.png (96x96)
+- android-icon-192x192.png (192x192)
+- logo512.png (512x512)
+
+Apple Touch Icons:
+- apple-icon-57x57.png (57x57)
+- apple-icon-60x60.png (60x60)
+- apple-icon-72x72.png (72x72)
+- apple-icon-76x76.png (76x76)
+- apple-icon-114x114.png (114x114)
+- apple-icon-120x120.png (120x120)
+- apple-icon-144x144.png (144x144)
+- apple-icon-152x152.png (152x152)
+- apple-icon-180x180.png (180x180)
+
+Instructions for creating icons:
+1. Start with a square 512x512 PNG image with the Kondor logo
+2. Use an icon generator tool like https://realfavicongenerator.net/ or https://favicon.io/
+3. Upload your 512x512 image and generate all required sizes
+4. Replace this file and place all generated icons in the public folder
+
+The icons should have:
+- Clean, simple design that works at small sizes
+- Good contrast for visibility
+- Consistent branding with the Kondor logo
+- Transparent or white background
+- Professional appearance suitable for business use
+
+-->
+
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1976d2"/>
+  <circle cx="256" cy="200" r="80" fill="#FFF"/>
+  <rect x="236" y="280" width="40" height="120" fill="#FFF"/>
+  <rect x="196" y="380" width="120" height="20" fill="#FFF"/>
+  <text x="256" y="450" text-anchor="middle" fill="#FFF" font-family="Arial, sans-serif" font-size="32" font-weight="bold">KONDOR</text>
+</svg>
